@@ -1148,6 +1148,7 @@ User profile settings loader (KIK-599).
 - `get_tax_cost(gain_jpy: float) -> dict` — Calculate tax on capital gains.
 - `get_broker_info() -> dict` — Get broker name and account type.
 - `needs_tax_filing() -> bool` — Check if tax filing is required.
+- `get_screening_regions() -> dict` — Get preferred and excluded regions for screening.
 - `reset_cache()` — Clear cached profile (for testing).
 
 ### src.data.yahoo_client._cache
